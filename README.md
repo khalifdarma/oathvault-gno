@@ -19,7 +19,7 @@
 | **Reusable Pure Gno Package** | https://onyx.testnets.gno.land/p/g1y0llaukthdxqpgs8s35nrwknyx94sd0vm9n94s/oathmath |
 | **Live Companion Web Cockpit** | https://khalifdarma.github.io/oathvault-gno/ |
 | **Vault Address (Derived)** | `g1xtmc3h67td59e68x5n5zyllkmkmtn4h0tgyaq3` |
-| **Demo Video** | *(added once YouTube upload completes)* |
+| **Demo Video** | https://youtu.be/43OejeYZe9s |
 
 ---
 

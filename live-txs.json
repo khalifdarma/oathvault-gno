@@ -1,0 +1,104 @@
+{
+  "realmPath": "gno.land/r/g1y0llaukthdxqpgs8s35nrwknyx94sd0vm9n94s/oathvault",
+  "txs": [
+    {
+      "label": "Fund Contractor (8000000 ugnot)",
+      "hash": "A8DB064BB97B158B46D23BA60BD9D7B630F172B506EC6A59216C0E901D7BD658",
+      "height": 1623720
+    },
+    {
+      "label": "Fund Arbiter (6000000 ugnot)",
+      "hash": "EAD40391A9A1FE670E285477B4FE71A22BD31C1D780A0D2754FD2BD3BA246601",
+      "height": 1623721
+    },
+    {
+      "label": "Escrow #1 CreateEscrow (4.0 GNOT)",
+      "hash": "F5D5D41977B39E301F8C14968FC39C7BB61EB0A5357DA57BE072D09DD86F637E",
+      "height": 1623722
+    },
+    {
+      "label": "Escrow #1 M0 SubmitDeliverable",
+      "hash": "87E6D39B5CFE9327315FA02D81053626D1938B3EFCD373605FC2DA5E604BEF4F",
+      "height": 1623723
+    },
+    {
+      "label": "Escrow #1 M0 ReleaseMilestone (1.2 GNOT)",
+      "hash": "2FAE692948629D53BAFCAE3F5AB8285F25DF2505AE11C145C53919FEB0F7761F",
+      "height": 1623724
+    },
+    {
+      "label": "Escrow #1 M1 SubmitDeliverable",
+      "hash": "EFB69376ED1406F03C6E103EBFE52B3330D24621139E2BA1450843D3B1EF1404",
+      "height": 1623725
+    },
+    {
+      "label": "Escrow #2 CreateEscrow (3.000001 GNOT)",
+      "hash": "FD07A9409A3B46E72BFFA34E624BCDB65E7AA1C9FAE1B732022673EA8AC388DE",
+      "height": 1623726
+    },
+    {
+      "label": "Escrow #2 M0 SubmitDeliverable",
+      "hash": "20B9E2C84A9A6043BE843B15BF9978B323EDA6E63CA31CFABF1909E745B6FC35",
+      "height": 1623727
+    },
+    {
+      "label": "Escrow #2 RaiseDispute (Buyer)",
+      "hash": "1E24603C51001F4D286B8AF6FC64ADBD76A48343BB995E920CDC502696F08AEB",
+      "height": 1623728
+    },
+    {
+      "label": "Escrow #2 ResolveDispute (Arbiter 7000 bps)",
+      "hash": "6EC381C53E200FFC1872CEAE1E3A01943AE8117F85A904F85590703D834A7301",
+      "height": 1623729
+    },
+    {
+      "label": "Escrow #3 CreateEscrow (2.5 GNOT)",
+      "hash": "E6E1DE3F9DDEDE0A2B27147FDB8B29C64F2EB04E9A1A18F483A4D5A43920C59E",
+      "height": 1623730
+    },
+    {
+      "label": "Escrow #3 M0 SubmitDeliverable",
+      "hash": "8039E6A3B908CB075E824F932FD14A20D8B37C93C1850796AC12F2B4B20734E5",
+      "height": 1623731
+    },
+    {
+      "label": "Escrow #3 RaiseDispute (Contractor)",
+      "hash": "78C3016EB373223B91CC07DBDD2F71AAE3A1C101E830CCEEBB346154D80BDFB9",
+      "height": 1623732
+    },
+    {
+      "label": "Escrow #4 CreateEscrow (1.5 GNOT)",
+      "hash": "BC49D45C5A3E44BF5B1EDA866F4959C65B04C9BD6AC8F8576EA86C280EE286F6",
+      "height": 1623733
+    },
+    {
+      "label": "Escrow #4 M0 SubmitDeliverable",
+      "hash": "3A2138A760D491BC437FB80F8CD8F34A2717BCE337C603B4D77C558A2918776B",
+      "height": 1623734
+    },
+    {
+      "label": "Escrow #4 M0 ReleaseMilestone -> COMPLETED",
+      "hash": "F526B7485BC6C303E2DB838EEA0E228BE41C42AD9C8E46015858C1CB1453006C",
+      "height": 1623735
+    },
+    {
+      "label": "Escrow #5 CreateEscrow (1.0 GNOT, 10-block deadline)",
+      "hash": "2BF78B7AC56AA0DC37D2B9928762937644A86D29D2DFC6F5F0DBE032A17F2CB3",
+      "height": 1623736
+    },
+    {
+      "label": "Escrow #5 ClaimTimeoutRefund (1.0 GNOT)",
+      "hash": "3414F8FE84A9F5CD597C68285DEFCBDE9A5CCAA671642B3F042F30F0A7426B68",
+      "height": 1623748
+    }
+  ],
+  "summary": {
+    "totalEscrows": 5,
+    "totalDeposited": 12000001,
+    "totalReleased": 4800000,
+    "totalRefunded": 1900001,
+    "totalLocked": 5300000,
+    "vaultBalance": 5300000,
+    "solvent": true
+  }
+}

@@ -1,0 +1,9 @@
+.env
+.env.*
+node_modules/
+web/node_modules/
+web/dist/
+media/
+*.log
+.DS_Store
+

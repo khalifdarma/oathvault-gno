@@ -1,0 +1,16 @@
+{
+  "chainId": "onyx-1",
+  "rpcUrl": "https://rpc.latest.testnets.gno.land",
+  "gnowebUrl": "https://onyx.testnets.gno.land/r/g1y0llaukthdxqpgs8s35nrwknyx94sd0vm9n94s/oathvault",
+  "deployer": "g1y0llaukthdxqpgs8s35nrwknyx94sd0vm9n94s",
+  "oathmath": {
+    "skipped": true,
+    "pkgPath": "gno.land/p/g1y0llaukthdxqpgs8s35nrwknyx94sd0vm9n94s/oathmath"
+  },
+  "oathvault": {
+    "skipped": true,
+    "pkgPath": "gno.land/r/g1y0llaukthdxqpgs8s35nrwknyx94sd0vm9n94s/oathvault"
+  },
+  "vaultAddress": "g1xtmc3h67td59e68x5n5zyllkmkmtn4h0tgyaq3",
+  "deployedAt": "2026-12-04T16:59:02.339Z"
+}
